@@ -25,6 +25,13 @@
 </style>
 
     <div class="container">
+        @if (session('bienvenida'))
+            <div class="row justify-content-center mb-3">
+                <div class="col-md-10">
+                    <div class="alert alert-success mb-0" role="alert">{{ session('bienvenida') }}</div>
+                </div>
+            </div>
+        @endif
         <div class="row justify-content-center mb-4">
             <div class="col-md-10">
                 <h2 class="mb-0">{{ __('Mi cuenta') }}</h2>
